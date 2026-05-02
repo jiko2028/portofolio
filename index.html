@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zhicho Dimas Ardiansyah - Portfolio</title>
+    <!-- Google Fonts for Neobrutalism style -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="font-sans">
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full bg-white border-b-4 border-black z-50 shadow-sm transition-all">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-20 items-center">
+          <div class="flex-shrink-0 flex items-center">
+            <a href="#home" class="text-2xl font-bold border-2 border-black px-3 py-1 bg-neo-cyan shadow-neo hover:shadow-neo-active transition-all">ZDA.</a>
+          </div>
+          <!-- Desktop Menu -->
+          <div class="hidden md:flex space-x-2">
+            <a href="#home" class="nav-link px-4 py-2 font-bold border-2 border-transparent hover:border-black hover:bg-neo-pink transition-all rounded-sm">Home</a>
+            <a href="#about" class="nav-link px-4 py-2 font-bold border-2 border-transparent hover:border-black hover:bg-neo-cyan transition-all rounded-sm">About</a>
+            <a href="#skills" class="nav-link px-4 py-2 font-bold border-2 border-transparent hover:border-black hover:bg-neo-yellow transition-all rounded-sm">Skills</a>
+            <a href="#project" class="nav-link px-4 py-2 font-bold border-2 border-transparent hover:border-black hover:bg-neo-green transition-all rounded-sm">Project</a>
+            <a href="#github" class="nav-link px-4 py-2 font-bold border-2 border-transparent hover:border-black hover:bg-neo-purple transition-all rounded-sm">GitHub</a>
+            <a href="#contact" class="nav-link px-4 py-2 font-bold border-2 border-black bg-neo-yellow shadow-neo shadow-neo-hover shadow-neo-active transition-all rounded-sm ml-2">Contact</a>
+          </div>
+          <!-- Mobile menu button -->
+          <div class="md:hidden flex items-center">
+            <button id="mobile-menu-btn" class="p-2 border-2 border-black bg-neo-yellow shadow-neo">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-t-4 border-black">
+        <div class="flex flex-col px-4 py-4 space-y-2">
+          <a href="#home" class="font-bold p-2 border-2 border-black bg-neo-pink shadow-neo">Home</a>
+          <a href="#about" class="font-bold p-2 border-2 border-black bg-neo-cyan shadow-neo">About</a>
+          <a href="#skills" class="font-bold p-2 border-2 border-black bg-neo-yellow shadow-neo">Skills</a>
+          <a href="#project" class="font-bold p-2 border-2 border-black bg-neo-green shadow-neo">Project</a>
+          <a href="#github" class="font-bold p-2 border-2 border-black bg-neo-purple shadow-neo">GitHub</a>
+          <a href="#contact" class="font-bold p-2 border-2 border-black bg-white shadow-neo">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="pt-20">
+      <!-- Home Section -->
+      <section id="home" class="min-h-[90vh] flex items-center justify-center px-4 py-20 relative overflow-hidden">
+        <!-- Decorational elements -->
+        <div class="absolute top-20 left-10 w-24 h-24 bg-neo-pink border-4 border-black rounded-full shadow-neo hidden md:block animate-float"></div>
+        <div class="absolute bottom-20 right-10 w-32 h-32 bg-neo-cyan border-4 border-black shadow-neo transform rotate-12 hidden md:block animate-float-delay-1"></div>
+        <div class="absolute top-1/2 right-1/4 w-16 h-16 bg-neo-yellow border-4 border-black shadow-neo transform -rotate-12 hidden lg:block animate-float-delay-2"></div>
+        
+        <div class="max-w-4xl mx-auto z-10 text-center overflow-visible">
+          <div data-aos="fade-up">
+            <div class="animate-float inline-block border-4 border-black bg-neo-yellow px-6 py-2 mb-6 shadow-neo transform -rotate-2">
+              <h2 class="text-xl md:text-2xl font-bold">Halo, Saya</h2>
+            </div>
+          </div>
+          <div data-aos="fade-up" data-aos-delay="100">
+            <h1 class="animate-float-delay-1 text-5xl md:text-7xl lg:text-8xl font-black uppercase leading-tight mb-6 text-black drop-shadow-[4px_4px_0_rgba(0,0,0,1)] text-white" style="-webkit-text-stroke: 2px black;">
+              Zhicho Dimas
+              <br> Ardiansyah
+            </h1>
+          </div>
+          <div data-aos="fade-up" data-aos-delay="200">
+            <div class="animate-float bg-white border-4 border-black p-4 inline-block shadow-neo transform rotate-1 mb-10">
+            <p class="text-xl md:text-2xl font-bold">🎓 Freshgraduate S1 Sistem Informasi</p>
+            <p class="text-xl md:text-2xl font-bold mt-2">💻 Web Developer (Laravel Enthusiast)</p>
+            </div>
+          </div>
+          <br>
+          <div data-aos="fade-up" data-aos-delay="300">
+            <a href="#project" class="animate-float-delay-2 inline-block px-8 py-4 text-xl font-bold bg-neo-purple border-4 border-black shadow-neo shadow-neo-hover shadow-neo-active transition-all">Lihat Project Saya ↓</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="py-24 px-4 bg-neo-pink border-y-4 border-black relative overflow-hidden">
+        <!-- Decorational elements -->
+        <div class="absolute top-10 right-20 w-16 h-16 bg-neo-yellow border-4 border-black shadow-neo transform rotate-45 hidden md:block animate-float"></div>
+        
+        <div class="max-w-5xl mx-auto z-10 relative">
+          <div class="flex flex-col md:flex-row gap-12 items-center">
+            <div class="w-full md:w-1/2" data-aos="fade-right">
+              <div class="animate-float">
+                <div class="w-full aspect-square bg-white border-4 border-black shadow-neo-lg relative">
+                <div class="absolute inset-0 bg-neo-cyan opacity-20 pointer-events-none"></div>
+                <!-- Placeholder for photo -->
+                <div class="w-full h-full flex items-center justify-center font-black text-4xl overflow-hidden">
+                   <span class="text-center">PHOTO<br>PROFILE</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="w-full md:w-1/2 space-y-6" data-aos="fade-left">
+              <div class="animate-float-delay-1">
+                <h2 class="text-5xl font-black uppercase inline-block border-b-8 border-black pb-2 mb-6">About Me</h2>
+                <div class="bg-white border-4 border-black p-6 shadow-neo text-lg font-medium space-y-4">
+                <p>
+                  Saya adalah seorang lulusan baru (Freshgraduate) program studi <strong>S1 Sistem Informasi</strong>. Saya memiliki passion yang besar di bidang pengembangan web.
+                </p>
+                <p>
+                  Selama masa studi dan project independen, saya terbiasa membangun sistem berbasis web, sering menggunakan <strong>MySQL</strong> sebagai manajemen database dan sangat terampil menggunakan bahasa pemrograman <strong>PHP</strong> serta <strong>Python</strong>.
+                </p>
+                <p>
+                  Dalam praktiknya, saya menjadikan <strong>Laravel</strong> sebagai framework andalan untuk merancang dan membangun arsitektur website yang tangguh dan skalabel.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="py-24 px-4 bg-white relative overflow-hidden">
+        <!-- Decorational elements -->
+        <div class="absolute bottom-10 left-10 w-20 h-20 bg-neo-purple border-4 border-black rounded-full shadow-neo hidden md:block animate-float-delay-1"></div>
+        <div class="absolute top-20 right-20 w-12 h-12 bg-neo-cyan border-4 border-black shadow-neo transform rotate-12 hidden lg:block animate-float"></div>
+
+        <div class="max-w-6xl mx-auto z-10 relative">
+          <div class="text-center mb-16" data-aos="fade-up">
+            <div class="animate-float">
+              <h2 class="text-5xl font-black uppercase inline-block bg-neo-yellow border-4 border-black px-6 py-3 shadow-neo transform -rotate-2">Skills & Tools</h2>
+            </div>
+          </div>
+          
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <!-- Skill Cards -->
+            <div data-aos="zoom-in" data-aos-delay="0">
+              <div class="animate-float bg-neo-cyan border-4 border-black p-6 text-center shadow-neo hover:-translate-y-2 hover:shadow-neo-lg transition-all h-full">
+                <div class="text-5xl mb-4 font-black">PHP</div>
+                <p class="font-bold text-lg border-t-2 border-black pt-2">Advanced</p>
+              </div>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="100">
+              <div class="animate-float-delay-1 bg-neo-pink border-4 border-black p-6 text-center shadow-neo hover:-translate-y-2 hover:shadow-neo-lg transition-all h-full">
+                <div class="text-5xl mb-4 font-black">Python</div>
+                <p class="font-bold text-lg border-t-2 border-black pt-2">Intermediate</p>
+              </div>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="200">
+              <div class="animate-float-delay-2 bg-white border-4 border-black p-6 text-center shadow-neo hover:-translate-y-2 hover:shadow-neo-lg transition-all h-full">
+                <div class="text-5xl mb-4 font-black text-[#FF2D20]">Laravel</div>
+                <p class="font-bold text-lg border-t-2 border-black pt-2">Expert</p>
+              </div>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="300">
+              <div class="animate-float bg-neo-yellow border-4 border-black p-6 text-center shadow-neo hover:-translate-y-2 hover:shadow-neo-lg transition-all h-full">
+                <div class="text-5xl mb-4 font-black">MySQL</div>
+                <p class="font-bold text-lg border-t-2 border-black pt-2">Advanced</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Section -->
+      <section id="project" class="py-24 px-4 bg-neo-cyan border-y-4 border-black relative overflow-hidden">
+        <!-- Decorational elements -->
+        <div class="absolute top-1/2 left-4 w-12 h-12 bg-neo-pink border-4 border-black shadow-neo transform -rotate-12 hidden lg:block animate-float-delay-2"></div>
+        <div class="absolute top-20 right-10 w-24 h-24 bg-neo-yellow border-4 border-black rounded-full shadow-neo hidden md:block animate-float"></div>
+
+        <div class="max-w-6xl mx-auto z-10 relative">
+        <div class="max-w-6xl mx-auto z-10 relative">
+          <div data-aos="fade-right">
+            <h2 class="animate-float text-5xl font-black uppercase mb-16 inline-block bg-white border-4 border-black px-6 py-3 shadow-neo transform rotate-1">My Projects</h2>
+          </div>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Project 1 -->
+            <div data-aos="fade-up" data-aos-delay="0">
+              <div class="animate-float bg-white border-4 border-black flex flex-col h-full shadow-neo hover:shadow-neo-lg transition-transform hover:-translate-y-2">
+                <div class="h-48 bg-neo-yellow border-b-4 border-black flex items-center justify-center font-bold text-2xl p-4 text-center">
+                  E-Commerce Bintang Lembu
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                  <div class="flex gap-2 mb-4">
+                    <span class="px-2 py-1 bg-neo-pink border-2 border-black text-xs font-bold">Laravel</span>
+                    <span class="px-2 py-1 bg-white border-2 border-black text-xs font-bold">MySQL</span>
+                  </div>
+                  <h3 class="text-2xl font-black mb-2">Platform E-Commerce</h3>
+                  <p class="font-medium mb-4 flex-grow">Aplikasi penjualan lengkap dengan fitur checkout, Midtrans payment gateway, dan dashboard admin (sales report).</p>
+                  <a href="#" class="block text-center font-bold py-2 bg-neo-green border-2 border-black shadow-neo active:shadow-none active:translate-y-1 active:translate-x-1 transition-all">Lihat Detail →</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div data-aos="fade-up" data-aos-delay="100">
+              <div class="animate-float-delay-1 bg-white border-4 border-black flex flex-col h-full shadow-neo hover:shadow-neo-lg transition-transform hover:-translate-y-2">
+                <div class="h-48 bg-neo-purple border-b-4 border-black flex items-center justify-center font-bold text-2xl p-4 text-center">
+                  Sistem Informasi Alumni
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                  <div class="flex gap-2 mb-4">
+                    <span class="px-2 py-1 bg-neo-pink border-2 border-black text-xs font-bold">Laravel</span>
+                    <span class="px-2 py-1 bg-white border-2 border-black text-xs font-bold">PHP</span>
+                  </div>
+                  <h3 class="text-2xl font-black mb-2">Tracer Study</h3>
+                  <p class="font-medium mb-4 flex-grow">Aplikasi pendataan alumni kampus untuk keperluan akreditasi dan monitoring karir lulusan.</p>
+                  <a href="#" class="block text-center font-bold py-2 bg-neo-green border-2 border-black shadow-neo active:shadow-none active:translate-y-1 active:translate-x-1 transition-all">Lihat Detail →</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div data-aos="fade-up" data-aos-delay="200">
+              <div class="animate-float-delay-2 bg-white border-4 border-black flex flex-col h-full shadow-neo hover:shadow-neo-lg transition-transform hover:-translate-y-2">
+                <div class="h-48 bg-neo-green border-b-4 border-black flex items-center justify-center font-bold text-2xl p-4 text-center">
+                  Inventory Management
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                  <div class="flex gap-2 mb-4">
+                    <span class="px-2 py-1 bg-neo-pink border-2 border-black text-xs font-bold">Laravel</span>
+                    <span class="px-2 py-1 bg-white border-2 border-black text-xs font-bold">Python</span>
+                  </div>
+                  <h3 class="text-2xl font-black mb-2">Aplikasi Gudang</h3>
+                  <p class="font-medium mb-4 flex-grow">Sistem manajemen stok barang dengan fitur prediksi restock menggunakan algoritma Python sederhana.</p>
+                  <a href="#" class="block text-center font-bold py-2 bg-neo-green border-2 border-black shadow-neo active:shadow-none active:translate-y-1 active:translate-x-1 transition-all">Lihat Detail →</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div data-aos="fade-up" data-aos-delay="0">
+              <div class="animate-float bg-white border-4 border-black flex flex-col h-full shadow-neo hover:shadow-neo-lg transition-transform hover:-translate-y-2">
+                <div class="h-48 bg-neo-pink border-b-4 border-black flex items-center justify-center font-bold text-2xl p-4 text-center">
+                  Task Management App
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                  <div class="flex gap-2 mb-4">
+                    <span class="px-2 py-1 bg-neo-pink border-2 border-black text-xs font-bold">Laravel</span>
+                    <span class="px-2 py-1 bg-neo-yellow border-2 border-black text-xs font-bold">JS</span>
+                  </div>
+                  <h3 class="text-2xl font-black mb-2">Productivity Tool</h3>
+                  <p class="font-medium mb-4 flex-grow">Aplikasi to-do list dan manajemen proyek tim dengan fitur real-time notification.</p>
+                  <a href="#" class="block text-center font-bold py-2 bg-neo-green border-2 border-black shadow-neo active:shadow-none active:translate-y-1 active:translate-x-1 transition-all">Lihat Detail →</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div data-aos="fade-up" data-aos-delay="100">
+              <div class="animate-float-delay-1 bg-white border-4 border-black flex flex-col h-full shadow-neo hover:shadow-neo-lg transition-transform hover:-translate-y-2">
+                <div class="h-48 bg-neo-yellow border-b-4 border-black flex items-center justify-center font-bold text-2xl p-4 text-center">
+                  Sistem Penggajian (Payroll)
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                  <div class="flex gap-2 mb-4">
+                    <span class="px-2 py-1 bg-neo-pink border-2 border-black text-xs font-bold">Laravel</span>
+                    <span class="px-2 py-1 bg-white border-2 border-black text-xs font-bold">MySQL</span>
+                  </div>
+                  <h3 class="text-2xl font-black mb-2">HRIS & Payroll</h3>
+                  <p class="font-medium mb-4 flex-grow">Sistem absensi dan perhitungan gaji otomatis berdasarkan jam kerja dan potongan.</p>
+                  <a href="#" class="block text-center font-bold py-2 bg-neo-green border-2 border-black shadow-neo active:shadow-none active:translate-y-1 active:translate-x-1 transition-all">Lihat Detail →</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 6 (Landing Page) -->
+            <div data-aos="fade-up" data-aos-delay="200">
+              <div class="animate-float-delay-2 bg-white border-4 border-black flex flex-col h-full shadow-neo hover:shadow-neo-lg transition-transform hover:-translate-y-2">
+                <div class="h-48 bg-white border-b-4 border-black flex items-center justify-center font-bold text-2xl p-4 text-center" style="background-image: repeating-linear-gradient(45deg, #00e5ff 0, #00e5ff 2px, transparent 2px, transparent 8px);">
+                  <div class="bg-white border-2 border-black p-2">Company Landing Page</div>
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                  <div class="flex gap-2 mb-4">
+                    <span class="px-2 py-1 bg-neo-cyan border-2 border-black text-xs font-bold">HTML/CSS</span>
+                    <span class="px-2 py-1 bg-neo-yellow border-2 border-black text-xs font-bold">Tailwind</span>
+                  </div>
+                  <h3 class="text-2xl font-black mb-2">Company Profile</h3>
+                  <p class="font-medium mb-4 flex-grow">Landing page modern dan responsif untuk startup lokal untuk menampilkan layanan mereka.</p>
+                  <a href="#" class="block text-center font-bold py-2 bg-neo-green border-2 border-black shadow-neo active:shadow-none active:translate-y-1 active:translate-x-1 transition-all">Lihat Detail →</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- GitHub & Contact Section Wrapper -->
+      <div class="bg-neo-purple border-t-4 border-black">
+        
+        <!-- GitHub Section -->
+        <section id="github" class="py-20 px-4 border-b-4 border-black bg-white">
+          <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+            <div class="animate-float">
+              <h2 class="text-5xl font-black uppercase mb-8">Code & Contributions</h2>
+              <p class="text-xl font-medium mb-10 max-w-2xl mx-auto">Lihat langsung repository dari project-project yang saya kerjakan. Open source, clean code, dan commit history yang rapi.</p>
+              <a href="https://github.com/yourusername" target="_blank" class="inline-flex items-center gap-4 px-8 py-4 bg-black text-white text-2xl font-bold border-4 border-black shadow-neo-lg shadow-neo-hover shadow-neo-active transition-all hover:bg-white hover:text-black hover:border-black group">
+                <svg fill="currentColor" class="w-8 h-8 group-hover:text-black text-white" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                </svg>
+                Go to my GitHub
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 px-4 bg-neo-yellow">
+          <div class="max-w-4xl mx-auto" data-aos="zoom-in">
+            <div class="animate-float-delay-1">
+              <div class="bg-white border-8 border-black p-8 md:p-12 shadow-neo-lg relative">
+                <!-- Decor -->
+                <div class="absolute -top-6 -right-6 w-12 h-12 bg-neo-pink border-4 border-black rounded-full animate-float"></div>
+                <div class="absolute -bottom-6 -left-6 w-12 h-12 bg-neo-cyan border-4 border-black animate-float-delay-1"></div>
+                
+                <h2 class="text-5xl font-black uppercase mb-8">Let's Connect!</h2>
+                <p class="text-xl font-bold mb-8">Tertarik bekerja sama atau ingin bertanya seputar project? Silakan kirim pesan!</p>
+                
+                <form class="space-y-6">
+                <div>
+                  <label class="block text-lg font-bold mb-2">Nama Anda</label>
+                  <input type="text" class="w-full border-4 border-black p-4 text-lg bg-[#f4f4f4] focus:bg-white focus:outline-none focus:ring-4 focus:ring-neo-pink transition-all shadow-neo" placeholder="John Doe">
+                </div>
+                <div>
+                  <label class="block text-lg font-bold mb-2">Email</label>
+                  <input type="email" class="w-full border-4 border-black p-4 text-lg bg-[#f4f4f4] focus:bg-white focus:outline-none focus:ring-4 focus:ring-neo-cyan transition-all shadow-neo" placeholder="john@example.com">
+                </div>
+                <div>
+                  <label class="block text-lg font-bold mb-2">Pesan</label>
+                  <textarea rows="4" class="w-full border-4 border-black p-4 text-lg bg-[#f4f4f4] focus:bg-white focus:outline-none focus:ring-4 focus:ring-neo-green transition-all shadow-neo" placeholder="Halo, saya tertarik dengan profile Anda..."></textarea>
+                </div>
+                  <button type="button" class="w-full bg-neo-purple border-4 border-black py-4 text-2xl font-black uppercase shadow-neo shadow-neo-hover shadow-neo-active transition-all">
+                    Kirim Pesan!
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <footer class="bg-black text-white py-8 border-t-8 border-white">
+      <div class="max-w-7xl mx-auto px-4 text-center">
+        <p class="text-xl font-bold">© 2026 Zhicho Dimas Ardiansyah.</p>
+        <p class="font-medium mt-2 text-neo-yellow">Built with Vite, Tailwind CSS & Neobrutalism Style.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

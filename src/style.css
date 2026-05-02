@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neo-yellow: #ffde59;
+  --color-neo-pink: #ff91e4;
+  --color-neo-cyan: #00e5ff;
+  --color-neo-green: #00ff7f;
+  --color-neo-purple: #c58cf2;
+  --color-neo-bg: #fffce8;
+  --font-sans: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+}
+
+@layer utilities {
+  .shadow-neo {
+    box-shadow: 5px 5px 0px 0px rgba(0, 0, 0, 1);
+  }
+  .shadow-neo-lg {
+    box-shadow: 8px 8px 0px 0px rgba(0, 0, 0, 1);
+  }
+  .shadow-neo-hover:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0px 0px rgba(0, 0, 0, 1);
+  }
+  .shadow-neo-active:active {
+    transform: translate(4px, 4px);
+    box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 1);
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0) rotate(var(--tw-rotate, 0deg));
+    }
+    50% {
+      transform: translateY(-15px) rotate(var(--tw-rotate, 0deg));
+    }
+  }
+
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  .animate-float-delay-1 {
+    animation: float 3s ease-in-out 1s infinite;
+  }
+  
+  .animate-float-delay-2 {
+    animation: float 3s ease-in-out 2s infinite;
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+html {
+  scroll-padding-top: 80px; /* Offset for sticky navbar */
+}
+
+body {
+  background-color: var(--color-neo-bg);
+  color: #0f0f0f;
+}
+
+/* Custom scrollbar for better brutalist look */
+::-webkit-scrollbar {
+  width: 12px;
+  border-left: 2px solid black;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-neo-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-neo-pink);
+  border: 2px solid black;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-neo-yellow);
+}
